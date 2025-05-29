@@ -1,10 +1,7 @@
 ---
 title: References
 description: A brief summary of the page's contents.
-tags:
-  - game-dev
-  - design
-  - tutorial
+tags: []
 date: 2025-03-15
 draft: "false"
 ---
@@ -18,6 +15,10 @@ draft: "false"
 
 [quaternius.com](https://quaternius.com/)
 - The goat
+
+[The Book of Shaders](https://thebookofshaders.com/)
+
+[The Level Design Book](https://book.leveldesignbook.com/)
 
 ## Inspirational Sources
 [morrowind-modding.github.io - Morrowind modding wiki, great content and uses Giscus](https://morrowind-modding.github.io/)

@@ -11,11 +11,11 @@ kanban-plugin: board
 
 ## Drafting
 
-- [ ] Host in github
 
 
 ## Published
 
+- [ ] Host in github
 
 
 
