@@ -15,11 +15,13 @@ draft: "false"
 
 [gameidea.org](https://gameidea.org/2024/01/30/asset-creation-game-art/)
 - Game art asset creation intro for indie
+
 [quaternius.com](https://quaternius.com/)
 - The goat
 
 ## Inspirational Sources
 [morrowind-modding.github.io - Morrowind modding wiki, great content and uses Giscus](https://morrowind-modding.github.io/)
+
 [ericspiker.dev - Need more text based dev logs out here](https://ericspiker.dev/devlog/main/)
 
 ## Interesting Reads/Watches

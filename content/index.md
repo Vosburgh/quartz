@@ -10,7 +10,7 @@ draft: "false"
 ---
 
 # Introduction
-Hi I'm Nick, I work as a Software Developer and have a passion for games. The plan for this site is to document my progression in Game Development and write about what I find interesting. Hopefully I don't let this project die out lol.
+Documenting the areas of game development I'm interested in and think could be useful to others in a similar boat
 
 ## Resources
 - [Obsidian markdown syntax](https://help.obsidian.md/syntax)
