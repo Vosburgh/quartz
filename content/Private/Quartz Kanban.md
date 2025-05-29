@@ -6,12 +6,12 @@ kanban-plugin: board
 
 ## Backlog
 
-- [ ] Host in github
 - [ ] [Add Giscus for a discussion section](https://giscus.app/)
 
 
 ## Drafting
 
+- [ ] Host in github
 
 
 ## Published
