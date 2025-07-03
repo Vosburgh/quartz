@@ -3,6 +3,7 @@ title: Materials
 description: A brief summary of the page's contents.
 tags:
   - tutorial
+  - material
 date: 2025-05-29
 draft: "false"
 ---

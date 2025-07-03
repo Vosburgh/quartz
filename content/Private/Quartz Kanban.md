@@ -7,6 +7,7 @@ kanban-plugin: board
 ## Backlog
 
 - [ ] [Add Giscus for a discussion section](https://giscus.app/)
+- [ ] Thumbnail table of contents
 
 
 ## Drafting

@@ -1,9 +1,9 @@
 ---
 title: References
 description: A brief summary of the page's contents.
-tags: []
+tags: 
 date: 2025-03-15
-draft: "false"
+draft: "true"
 ---
 
 ## External Links
@@ -20,15 +20,14 @@ draft: "false"
 
 [The Level Design Book](https://book.leveldesignbook.com/)
 
-## Inspirational Sources
+## Inspirational
 [morrowind-modding.github.io - Morrowind modding wiki, great content and uses Giscus](https://morrowind-modding.github.io/)
 
 [ericspiker.dev - Need more text based dev logs out here](https://ericspiker.dev/devlog/main/)
 
 ## Interesting Reads/Watches
-Parallax's and their innovative uses: [how this game made millions of rooms using 1 polygon - YouTube](https://www.youtube.com/watch?v=eX7x1mJrQJs)
-	- Parallax mapping
-	- Parallax cubemap (Spiderman ps5, apartment rooms )
+Parallax: [how this game made millions of rooms using 1 polygon - YouTube](https://www.youtube.com/watch?v=eX7x1mJrQJs)
+
 
 ## Snippets
 

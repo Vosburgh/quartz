@@ -9,6 +9,9 @@ draft: "false"
 # Introduction
 Documenting the areas of game development I'm interested in and think could be useful to others in a similar boat.
 
+# Hold up
+Lemme get some content first.
+
 ---
 
-_Last updated: 2025-03-15_
+_Last updated: 2025-05-30_
