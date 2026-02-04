@@ -13,7 +13,6 @@ draft: "false"
 # Weapon Sway
 
 ## Summary
-
 Given a scene structure like so:
 
 ```gdscript 

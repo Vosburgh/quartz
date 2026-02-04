@@ -20,6 +20,10 @@ draft: "true"
 
 [The Level Design Book](https://book.leveldesignbook.com/)
 
+[Cat Like Coding](https://catlikecoding.com/)
+
+[Minions Art](https://minionsart.github.io/tutorials/index.html)
+
 ## Inspirational
 [morrowind-modding.github.io - Morrowind modding wiki, great content and uses Giscus](https://morrowind-modding.github.io/)
 
@@ -27,7 +31,6 @@ draft: "true"
 
 ## Interesting Reads/Watches
 Parallax: [how this game made millions of rooms using 1 polygon - YouTube](https://www.youtube.com/watch?v=eX7x1mJrQJs)
-
 
 ## Snippets
 
